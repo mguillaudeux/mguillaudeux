@@ -31,6 +31,17 @@ I explore health data, make it shareable without exposing anyone (synthetic data
 
 </details>
 
+### 🗺️ Expéditions en cours / Ongoing expeditions
+
+Des sujets sérieux expliqués par un thème léger. *Serious topics, light themes.*
+
+| Expédition | La question / The question |
+| --- | --- |
+| ⚽ [**Tableau noir**](https://mguillaudeux.github.io/tableau-noir/) | L'analyse tactique du foot, à la craie, avec des données ouvertes. *Football tactics in chalk, with open data.* |
+| 🦭 [**Re-identify me!**](https://mguillaudeux.github.io/re-identify-me) | Pourquoi retirer le nom ne suffit pas à rendre anonyme ? *Why isn't removing a name enough?* |
+| 🍞 [**Find your earth sandwich bro**](https://mguillaudeux.github.io/find-your-earth-sandwich-bro/) | Où ton *sandwich bro* doit-il poser sa tranche, aux antipodes ? *Where must your sandwich bro lay their slice?* |
+| 🧪 [**Synthédex**](https://github.com/mguillaudeux/synthedex) · *en chantier* | De faux Pokémon crédibles sont-ils utiles, et sont-ils sûrs ? *Are believable fake Pokémon useful, and safe?* |
+
 ### 📜 Spécimens publiés / Publications
 
 | Année | Publication | Rôle |
@@ -47,8 +58,3 @@ I explore health data, make it shareable without exposing anyone (synthetic data
 - **Nov. 2025** · Cas pratique d'anonymisation, du traitement jusqu'à son évaluation · AFCDP, en ligne
 - **Mai 2025** · How to Produce and Evaluate Synthetic Data · Synthetic Data Summit, Montréal
 - **Oct. 2024** · Anonymisation, pseudonymisation, données synthétiques · European Health Data Protection Congress, Paris
-
-### 🗺️ Expéditions en cours / Ongoing expeditions
-
-Petits projets publics en préparation : ils apparaîtront ici au fil de l'eau.
-*Small public projects are on their way and will show up here.*
