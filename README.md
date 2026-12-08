@@ -40,7 +40,7 @@ Des sujets sérieux expliqués par un thème léger. *Serious topics, light them
 | ⚽ [**Tableau noir**](https://mguillaudeux.github.io/tableau-noir/) | L'analyse tactique du foot, à la craie, avec des données ouvertes. *Football tactics in chalk, with open data.* |
 | 🦭 [**Re-identify me!**](https://mguillaudeux.github.io/re-identify-me) | Pourquoi retirer le nom ne suffit pas à rendre anonyme ? *Why isn't removing a name enough?* |
 | 🍞 [**Find your earth sandwich bro**](https://mguillaudeux.github.io/find-your-earth-sandwich-bro/) | Où ton *sandwich bro* doit-il poser sa tranche, aux antipodes ? *Where must your sandwich bro lay their slice?* |
-| 🧪 [**Synthédex**](https://github.com/mguillaudeux/synthedex) · *en chantier* | De faux Pokémon crédibles sont-ils utiles, et sont-ils sûrs ? *Are believable fake Pokémon useful, and safe?* |
+| 🧪 [**Synthédex**](https://mguillaudeux.github.io/synthedex/) | Des chimères de Pokémon peuvent-elles être fidèles sans trahir les vrais ? *Can Pokémon chimeras stay true without betraying the real ones?* |
 
 ### 📜 Spécimens publiés / Publications
 
